@@ -53,13 +53,23 @@ page('index.html','Beneath the Burn','Halal smash burgers and smoked beef, Frida
 def item(name,price,desc=''):
     return f'<div class="item"><b>{name}</b><i>{price}</i>{f"<p>{desc}</p>" if desc else ""}</div>'
 
-page('menu.html','Menu · Beneath the Burn','Smash burgers, smoked beef loaded fries, sides, sauces, shakes and smoked chai, with prices.',f'''
+page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, smoked beef loaded fries, sides, sauces, shakes and smoked chai, with prices.',f'''
 <section class="page-head"><div class="wrap"><h1>Menu</h1><div class="rule"></div><p class="intro">All our meat is halal. Please tell us about any allergies before you order, and see our <a href="allergens.html">allergen guide</a>.</p></div></section>
 <section style="border-top:0;padding-top:48px"><div class="wrap cols">
  <div><h3>Burgers</h3>
   {item("Single Smash","£7.50","A smashed British beef patty with American cheese, pickles, caramelised onions and House Sauce in a soft brioche bun.")}
   {item("Double Smash","£10","Two smashed patties, double American cheese, pickles, caramelised onions and House Sauce.")}
   {item("Crispy Buttermilk Chicken","£8.50","A crisp buttermilk chicken fillet with lettuce, cheese and your choice of sauce.")}
+ </div>
+ <div><h3>Meal deal</h3>
+  {item("Double Smash Meal","£14","A Double Smash, fries and a soft drink. Swap the fries for any loaded fries for £7 more.")}
+ </div>
+ <div><h3>Make it yours</h3>
+  {item("Extra patty","£2.50","On a Single or Double Smash.")}
+  {item("Turkey bacon","£1.50")}
+  {item("Jalapeños","£0.75")}
+  {item("Extra caramelised onions","£0.75")}
+  <p class="note">Want something left off? Ask for no pickles, no onions, no cheese or no bun.</p>
  </div>
  <div><h3>Smoked beef &amp; loaded fries</h3>
   {item("Pulled Beef Loaded Fries","£10","Slow-smoked pulled beef chuck over fries, finished with Spiced BBQ.")}
@@ -82,6 +92,7 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, smoked beef loaded f
  <div><h3>Drinks</h3>
   {item("Milkshakes","£6","Vanilla · Peanut Butter")}
   {item("Smoked Chai","£3.50","Spiced chai poured through a coal-heated clay pot.")}
+  {item("Soft drinks","£1.50","Cans. Our range is coming soon.")}
  </div>
  <div><h3>Kids</h3>
   {item("Kids Meal","£9","Chicken nuggets and small fries, or a single patty burger and small fries.")}
