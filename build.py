@@ -74,7 +74,7 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, smoked beef loaded f
  </div>
  <div><h3>Sauces</h3>
   <ul class="chips"><li>House Sauce</li><li>Signature Chilli</li><li>Extra Hot Chilli</li><li>Golden Dip</li><li>Spiced BBQ</li></ul>
-  <p class="note" style="margin:0 0 20px">One sauce comes with every burger and loaded fries.</p>
+  <p class="note" style="margin:0 0 20px">One sauce comes with every burger and loaded fries: House Sauce, Signature Chilli, Extra Hot Chilli or Spiced BBQ. Golden Dip is always £2 extra.</p>
   {item("Extra Golden Dip","£2")}
   {item("Extra Extra Hot Chilli","£1")}
   {item("Any other extra sauce","£0.75")}
