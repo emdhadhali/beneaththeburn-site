@@ -66,6 +66,7 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken
  </div>
  <div><h3>Make it yours</h3>
   {item("Extra patty","£2.50","On a Single or Double Smash.")}
+  {item("Extra cheese","£0.50")}
   {item("Turkey bacon","£1.50")}
   {item("Jalapeños","£0.75")}
   {item("Caramelised onions","£1","Swap the pickled onions for caramelised onions.")}
