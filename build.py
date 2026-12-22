@@ -53,7 +53,7 @@ page('index.html','Beneath the Burn','Halal smash burgers and smoked beef, Frida
 def item(name,price,desc=''):
     return f'<div class="item"><b>{name}</b><i>{price}</i>{f"<p>{desc}</p>" if desc else ""}</div>'
 
-page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, smoked beef loaded fries, sides, sauces, shakes and smoked chai, with prices.',f'''
+page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken and smoked beef loaded fries, sides, sauces, shakes and smoked chai, with prices.',f'''
 <section class="page-head"><div class="wrap"><h1>Menu</h1><div class="rule"></div><p class="intro">All our meat is halal. Please tell us about any allergies before you order, and see our <a href="allergens.html">allergen guide</a>.</p></div></section>
 <section style="border-top:0;padding-top:48px"><div class="wrap cols">
  <div><h3>Burgers</h3>
@@ -62,7 +62,7 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, smoked 
   {item("Crispy Buttermilk Chicken","£8.50","A crisp buttermilk chicken fillet with lettuce, cheese and your choice of sauce.")}
  </div>
  <div><h3>Meal deal</h3>
-  {item("Double Smash Meal","£14","A Double Smash, fries and a soft drink. Swap the fries for any loaded fries for £7 more.")}
+  {item("Double Smash Meal","£14","A Double Smash, fries and a soft drink. Swap the fries for Crispy Chicken Loaded Fries for £5 more, or any smoked loaded fries for £7 more.")}
  </div>
  <div><h3>Make it yours</h3>
   {item("Extra patty","£2.50","On a Single or Double Smash.")}
@@ -71,7 +71,8 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, smoked 
   {item("Caramelised onions","£1","Swap the pickled onions for caramelised onions.")}
   <p class="note">Want something left off? Ask for no pickled onions, no cheese or no bun.</p>
  </div>
- <div><h3>Smoked beef &amp; loaded fries</h3>
+ <div><h3>Loaded fries</h3>
+  {item("Crispy Chicken Loaded Fries","£8","Crispy buttermilk chicken over fries, with your choice of sauce.")}
   {item("Pulled Beef Loaded Fries","£10","Slow-smoked pulled beef chuck over fries, finished with Spiced BBQ.")}
   {item("Burnt Ends Loaded Fries","£10","Smoked, caramelised beef burnt ends over fries.")}
   {item("Chicken Confit Loaded Fries","£10","Smoked chicken thigh slow-cooked in ghee, over fries.")}
