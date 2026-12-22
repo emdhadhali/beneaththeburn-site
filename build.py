@@ -81,7 +81,7 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken
  </div>
  <div><h3>Sides</h3>
   {item("Fries","£3")}
-  {item("Mac Pie","£4.50","Baked macaroni pie with three cheeses and a gentle chilli warmth.")}
+  {item("Naga Mac Pie","£4.50","Baked macaroni pie with three cheeses and a gentle chilli warmth.")}
   {item("House Slaw","£3","Our fresh take on coleslaw: raw mango, pomegranate, herbs and a tangy lime dressing. No mayo.")}
  </div>
  <div><h3>Sauces</h3>
@@ -137,15 +137,15 @@ page('allergens.html','Allergens · Beneath the Burn','Allergen information for 
 <section style="border-top:0;padding-top:40px"><div class="wrap"><h3>Allergens to know about</h3>
 <div class="tablewrap"><table>
 <tr><th scope="col">Allergen</th><th scope="col">Found in</th></tr>
-<tr><td>Fish</td><td>Spiced BBQ (Worcestershire sauce), so Pulled Beef and Burnt Ends Loaded Fries</td></tr>
-<tr><td>Peanuts</td><td>Peanut Butter milkshake</td></tr>
-<tr><td>Milk</td><td>Cheese, Chicken Confit (ghee), Mac Pie, milkshakes, Smoked Chai</td></tr>
-<tr><td>Cereals containing gluten</td><td>Buns, Mac Pie, Peanut Butter milkshake, Signature Chilli, Spiced BBQ</td></tr>
-<tr><td>Egg</td><td>House Sauce, Golden Dip, Mac Pie</td></tr>
+<tr><td>Peanuts</td><td>Peanut Butter milkshake. May contain: Signature Chilli, Naga Mac Pie and House Slaw (from the naga pickle we use), so also any burger or loaded fries served with Signature Chilli</td></tr>
+<tr><td>Nuts</td><td>May contain: Signature Chilli, Naga Mac Pie and House Slaw (from the naga pickle we use), so also any burger or loaded fries served with Signature Chilli</td></tr>
+<tr><td>Milk</td><td>Cheese, Chicken Confit (ghee), Naga Mac Pie, milkshakes, Smoked Chai</td></tr>
+<tr><td>Cereals containing gluten</td><td>Buns, Naga Mac Pie, House Slaw, Peanut Butter milkshake, Signature Chilli</td></tr>
+<tr><td>Egg</td><td>House Sauce, Golden Dip, Naga Mac Pie</td></tr>
 <tr><td>Celery</td><td>Ketchup-based sauces such as House Sauce (to be confirmed against final brands)</td></tr>
-<tr><td>Mustard</td><td>House Sauce, Mac Pie, House Slaw, Spiced BBQ</td></tr>
+<tr><td>Mustard</td><td>House Sauce, Signature Chilli, Naga Mac Pie, House Slaw, Spiced BBQ</td></tr>
 </table></div>
-<p class="note" style="margin-top:24px">This is a summary, not the full list. Recipes and suppliers can change, so always check with us when you order.</p>
+<p class="note" style="margin-top:24px">We are still checking the labels of the beef stock and BBQ sauce in Spiced BBQ, Pulled Beef and Burnt Ends, so ask us about those dishes. This is a summary, not the full list. Recipes and suppliers can change, so always check with us when you order.</p>
 </div></section>
 ''')
 
