@@ -62,7 +62,7 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken
   {item("Crispy Buttermilk Chicken","£8.50","A crisp buttermilk chicken fillet with lettuce, cheese and your choice of sauce.")}
  </div>
  <div><h3>Meal deal</h3>
-  {item("Double Smash Meal","£14","A Double Smash, fries and a soft drink. Swap the fries for Crispy Chicken Loaded Fries for £5 more, or any smoked loaded fries for £7 more.")}
+  {item("Double Smash Meal","£14","A Double Smash, fries and an ICE soft drink. Swap the fries for Crispy Chicken Loaded Fries for £5 more, or any smoked loaded fries for £7 more.")}
  </div>
  <div><h3>Make it yours</h3>
   {item("Extra patty","£2.50","On a Single or Double Smash.")}
@@ -94,7 +94,7 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken
  <div><h3>Drinks</h3>
   {item("Milkshakes","£6","Vanilla · Peanut Butter")}
   {item("Smoked Chai","£3.50","Spiced chai poured through a coal-heated clay pot.")}
-  {item("Soft drinks","£2","Cans. Our range is coming soon.")}
+  {item("ICE soft drinks","£2","Cola · Cola No Sugar")}
  </div>
  <div><h3>Kids</h3>
   {item("Kids Meal","£9","Chicken nuggets and small fries, or a single patty burger and small fries.")}
