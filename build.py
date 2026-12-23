@@ -7,8 +7,8 @@ ORDER_LINK='https://beneaththeburn.sumupstore.com/'
 COMPANY='Ali Management Limited'
 COMPANY_NO='12861820'
 TRADING_ADDRESS='Roll With It Café, Pump Lane, Hayes UB3 3NB'
-# Business email. Required by the E-Commerce Regulations 2002, reg 6. Set it once the mailbox exists; every page picks it up.
-EMAIL=''
+# Business email. Required by the E-Commerce Regulations 2002, reg 6. Every page picks it up from here.
+EMAIL='beneaththeburn00@gmail.com'
 UPDATED='23 December 2026'
 NAV=[('index.html','Home'),('menu.html','Menu'),('about.html','About'),('allergens.html','Allergens'),('contact.html','Contact')]
 def page(fn,title,desc,body):
@@ -169,7 +169,7 @@ page('contact.html','Contact · Beneath the Burn','Find us and get in touch.',f'
 <section style="border-top:0;padding-top:40px"><div class="wrap cards">
  <div><h2 class="label">Find us</h2><p class="big">Roll With It Café</p><p>Pump Lane, Hayes UB3 3NB</p><p style="color:var(--mute)">Collection only.</p></div>
  <div><h2 class="label">Opening</h2><p class="big">Friday &amp; Saturday</p><p>7pm to 11pm</p><p style="color:var(--mute)">From January 2027.</p></div>
- <div><h2 class="label">Message us</h2><p class="big">Instagram</p><p><a href="{IG}">@beneaththeburn</a></p><p style="color:var(--mute)">For questions, events and dates.</p>{f'<p><a href="mailto:{EMAIL}">{EMAIL}</a></p>' if EMAIL else ''}</div>
+ <div><h2 class="label">Message us</h2><p class="big">Instagram or email</p><p><a href="{IG}">@beneaththeburn</a></p><p style="color:var(--mute)">For questions, events and dates.</p>{f'<p><a href="mailto:{EMAIL}">{EMAIL}</a></p>' if EMAIL else ''}</div>
  <div><h2 class="label">Company details</h2><p class="big">{COMPANY}</p><p>Trading as Beneath the Burn. Registered in England and Wales, company number {COMPANY_NO}.</p><p style="color:var(--mute)">Trading address: {TRADING_ADDRESS}.</p></div>
 </div></section>
 ''')
@@ -192,11 +192,11 @@ legal('privacy.html','Privacy and cookies','What personal data we use, why, and 
 <h2>Allergies</h2>
 <p>If you tell us about an allergy, that can be health information. We use it only to prepare your order safely, and only with your agreement, which you give by choosing to tell us. You can also tell us in person without it being written down online.</p>
 <h2>When you message us</h2>
-<p>If you message us on Instagram or write to us, we use your details to reply. Our reason is our legitimate interest in answering you. We don't have a mailing list and don't send marketing messages.</p>
+<p>If you email us, message us on Instagram or write to us, we use your details to reply. Our reason is our legitimate interest in answering you. We don't have a mailing list and don't send marketing messages.</p>
 <h2>How long we keep it</h2>
 <p>We keep sales and accounting records for six years from the end of the financial year they relate to. We delete messages when we no longer need them to deal with your question or a complaint.</p>
 <h2>Who we share it with</h2>
-<p>We don't sell your data. We share it only with the services that help us run the business, such as SumUp and our accountant, and with authorities where the law requires it. SumUp, GitHub and Instagram may handle data outside the UK, under the safeguards described in their own policies.</p>
+<p>We don't sell your data. We share it only with the services that help us run the business, such as SumUp, Google (for email) and our accountant, and with authorities where the law requires it. SumUp, GitHub, Google and Instagram may handle data outside the UK, under the safeguards described in their own policies.</p>
 <h2>Your rights</h2>
 <p>You can ask us for a copy of your data, or ask us to correct it, delete it, limit how we use it or move it to another service. You can object to our using it, and take back any consent at any time. It's free, and we'll reply within one month.</p>
 <h2>Questions and complaints</h2>
