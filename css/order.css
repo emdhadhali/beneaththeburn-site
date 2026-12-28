@@ -1,0 +1,92 @@
+[hidden]{display:none!important}
+.o-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;align-items:start}
+.o-menu{display:grid;gap:36px}
+.o-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.o-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-content:start;text-align:left;background:var(--bg2);border:1px solid var(--line);color:var(--ink);padding:16px;min-height:64px;font:inherit;cursor:pointer}
+.o-item:hover:not(:disabled){border-color:var(--cu)}
+.o-item b{font:600 18px/1.3 "Playfair Display",Georgia,serif}
+.o-item i,.o-lines i{font-style:normal;font-weight:600}
+.o-item span{grid-column:1/-1;color:var(--mute);font-size:14px;line-height:1.5}
+.o-item:disabled{cursor:default;color:var(--mute)}
+fieldset{border:0;padding:0;margin:0 0 26px}
+legend{padding:0;margin:0 0 10px;font-weight:600}
+.o-opts{display:flex;flex-wrap:wrap;gap:8px}
+#o-item fieldset,#k-nights,#k-sold{display:flex;flex-wrap:wrap;gap:8px}
+#o-item legend{float:left;width:100%}
+.o-opt{position:relative;display:inline-flex;cursor:pointer}
+.o-opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.o-opt span{border:1px solid var(--line);background:var(--bg);padding:10px 14px;min-height:44px;font-size:15px}
+.o-opt em{font-style:normal;color:var(--mute)}
+.o-opt input:checked+span{background:var(--btn);border-color:var(--cu2)}
+.o-opt input:checked+span em{color:var(--ink)}
+.o-opt input:focus-visible+span{outline:2px solid var(--cu2);outline-offset:3px}
+.o-opt input:disabled{cursor:default}
+.o-opt input:disabled+span{color:var(--mute);border-style:dashed}
+.o-field{display:grid;gap:6px;margin:0 0 16px}
+.o-field label{font-size:15px;font-weight:500}
+.o-field small{color:var(--mute);font-size:13px}
+.o-field input,.o-field textarea,.o-field select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid #7b7266;padding:11px 12px;min-height:48px;width:100%}
+.o-field input[name=reg]{text-transform:uppercase}
+.o-check{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;margin:0 0 20px;font-size:15px}
+.o-check input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--cu)}
+.o-side{background:var(--bg2);border:1px solid var(--line);padding:26px 24px}
+.o-side h2{font-size:28px;margin:0 0 16px}
+.o-side form{margin-top:30px}
+.o-side .btn,.o-dialog .btn{width:100%;text-align:center}
+.btn:disabled{opacity:.7;cursor:default}
+.o-lines{list-style:none;margin:0;padding:0}
+.o-lines li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.o-lines li>span,.o-lines li>.o-qty{grid-column:1/-1}
+.o-lines li>span,.o-empty{color:var(--mute);font-size:14px}
+.o-lines li.o-empty{display:block}
+.o-total{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0 0;margin:0;font-weight:600}
+.o-total b{font:600 30px/1 "Playfair Display",Georgia,serif}
+.o-qty{display:flex;align-items:center;gap:8px;margin-top:6px}
+.o-qty button{width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+.o-qty button:hover{border-color:var(--cu)}
+.o-qty output{min-width:28px;text-align:center;font-weight:600}
+.o-err{color:#f0a58a!important}
+.o-error{border-left:3px solid #f0a58a;padding:4px 0 4px 14px;margin:0 0 18px}
+.o-dialog{background:var(--bg2);color:var(--ink);border:1px solid var(--line);width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:hidden}
+.o-dialog[open]{display:flex}
+.o-dialog::backdrop{background:rgba(10,10,9,.75)}
+.o-dialog form{display:flex;flex-direction:column;flex:1;max-height:inherit}
+.o-dialog .in{overflow-y:auto;padding:24px 22px}
+.o-dialog h2{font-size:28px;margin:0 0 8px}
+.o-dialog .note{margin:0 0 20px}
+.o-dialog .acts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding:14px 22px;border-top:1px solid var(--line)}
+.o-bar{display:none}
+.o-bar.o-off{visibility:hidden}
+.o-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:900px){
+ .o-layout{grid-template-columns:minmax(0,1fr)}
+ .o-bar{position:sticky;bottom:0;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--btn);color:var(--ink);text-decoration:none;padding:16px 20px calc(16px + env(safe-area-inset-bottom));font-weight:600}
+}
+.s-no{font:600 clamp(44px,9vw,64px)/1 "Playfair Display",Georgia,serif;margin:0 0 22px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px;margin:0 0 26px}
+dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
+.s-box{background:var(--bg2);border:1px solid var(--cu);padding:22px;margin:0 0 28px}
+.k-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:16px}
+.k-top h1{font-size:34px;margin-right:auto}
+.k-top select{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid #7b7266;min-height:44px;padding:8px 12px}
+.k-top .btn{padding:10px 18px}
+.k-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin:0 0 36px}
+.k-card{background:var(--bg2);border:1px solid var(--line);padding:18px;display:flex;flex-direction:column}
+.k-card p{margin:0 0 8px}
+.k-card header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.k-card header b{font:600 32px/1 "Playfair Display",Georgia,serif}
+.k-card mark{background:var(--ink);color:var(--bg);font-weight:600;padding:2px 8px;letter-spacing:.06em;white-space:nowrap}
+.k-now{border:2px solid var(--cu2)}
+.k-here{background:var(--btn);padding:8px 12px;font-weight:600}
+.k-allergy{border:2px solid #f0a58a;padding:8px 12px;font-weight:600}
+.k-card ul{list-style:none;margin:6px 0 10px;padding:0}
+.k-card li{padding:8px 0;border-top:1px solid var(--line)}
+.k-card li span{display:block;color:var(--mute);font-size:15px}
+.k-card footer{border:0;padding:0;font-size:14px;margin-bottom:12px}
+.k-card .btns{margin-top:auto;justify-content:flex-start}
+.k-card .btn{padding:11px 18px}
+details.k-set{border:1px solid var(--line);padding:0 18px;margin-bottom:30px}
+details.k-set summary{padding:14px 0;cursor:pointer;font-weight:600}
+.k-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0 18px}
+.k-login{max-width:380px}
+.note a,.k-card a{overflow-wrap:anywhere}

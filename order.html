@@ -4,31 +4,62 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Order · Beneath the Burn</title>
-<meta name="description" content="Order at the counter, or order online, pay, and collect at a time you choose.">
-<meta name="claude:search" content="Beneath the Burn website, Order at the counter, or order online, pay, and collect at a time you choose. Multi-page site for a halal smash burger and smoked meats kitchen in Hayes: home, menu with prices, order and collect, about, allergens and contact pages. Dark charcoal pages with an ivory serif wordmark and copper accents.">
+<meta name="description" content="Order online, pick a time, and collect from the café or have it brought to your car.">
+<meta name="claude:search" content="Beneath the Burn website, Order online, pick a time, and collect from the café or have it brought to your car. Multi-page site for a halal smash burger and smoked meats kitchen in Hayes: home, menu with prices, order and collect, about, allergens and contact pages. Dark charcoal pages with an ivory serif wordmark and copper accents.">
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/order.css">
+<script type="module" src="js/order.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <nav aria-label="Main"><div class="wrap"><a class="mark" href="index.html">BENEATH THE BURN</a><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="allergens.html">Allergens</a></li><li><a href="contact.html">Contact</a></li><li><a class="cta" href="order.html" aria-current=page>Order</a></li></ul></div></nav>
 <main id="main" tabindex="-1">
 
-<section class="page-head"><div class="wrap"><h1>Order</h1><div class="rule"></div><p class="intro">Everything is cooked for collection at Roll With It Café in Hayes, Friday and Saturday, 7pm to 11pm.</p></div></section>
-<section style="border-top:0;padding-top:48px"><div class="wrap split">
- <div><h2>Order ahead</h2><div class="rule"></div>
-  <ol class="steps">
-   <li><div><b>Choose your food</b><span>Pick from the full menu online.</span></div></li>
-   <li><div><b>Pick a collection time</b><span>Choose a slot that suits you. Slots are limited so every order gets cooked properly.</span></div></li>
-   <li><div><b>Pay online</b><span>Pay by card when you order.</span></div></li>
-   <li><div><b>Collect</b><span>Come to the café at your time and give your name.</span></div></li>
-  </ol>
-  <div class="btns" style="justify-content:flex-start"><a class="btn solid" href="https://beneaththeburn.sumupstore.com/" rel="noopener">Order online</a></div>
-  <p class="note" style="margin-top:20px">Online orders are placed and paid for on our SumUp store. If the store shows as closed, online ordering isn't open yet. Please read our <a href="allergens.html">allergen guide</a>, <a href="terms.html">terms</a> and <a href="refunds.html">refund policy</a> before you pay.</p>
+<section class="page-head"><div class="wrap"><h1>Order</h1><div class="rule"></div><p class="intro">Cooked for your time at Roll With It Café in Hayes, Friday and Saturday, 7pm to 11pm. Collect it inside, or wait in your car and we'll bring it out.</p></div></section>
+<section style="border-top:0;padding-top:40px">
+ <div class="wrap">
+  <p id="o-loading">Loading the menu…</p>
+  <noscript><p>Online ordering needs JavaScript. You can also order at the counter when we're open.</p></noscript>
+  <div id="o-closed" hidden><div class="split">
+   <div><h2>Online ordering isn't open right now</h2><div class="rule"></div><div class="prose"><p>When it opens, you'll choose your food here, pick a time, pay, and choose collection or kerbside pickup.</p><p>Dates go up on <a href="https://www.instagram.com/beneaththeburn/">Instagram</a> first.</p></div></div>
+   <div><h2>Walk in</h2><div class="rule"></div><div class="prose"><p>You can order at the counter when we're open. Card and contactless are accepted.</p><p>Got an allergy? Tell us before you order, and read our <a href="allergens.html">allergen guide</a>.</p></div></div>
+  </div></div>
+  <div id="o-app" class="o-layout" hidden>
+   <div>
+    <p class="note warn">Got an allergy? Read our <a href="allergens.html">allergen guide</a> before you choose. If you're not sure about anything, message us before you order.</p>
+    <div id="o-menu" class="o-menu"></div>
+   </div>
+   <div class="o-side" id="o-basket">
+    <h2>Your order</h2>
+    <ul class="o-lines" id="o-lines"></ul>
+    <p class="o-total"><span>Total</span><b id="o-total">£0.00</b></p>
+    <form id="o-form">
+     <fieldset><legend>How would you like it?</legend><div class="o-opts">
+      <label class="o-opt"><input type="radio" name="method" value="collect" required><span>Collection</span></label>
+      <label class="o-opt"><input type="radio" name="method" value="kerbside"><span>Kerbside, to my car</span></label></div></fieldset>
+     <fieldset id="o-car" hidden disabled><legend>Your car</legend>
+      <div class="o-field"><label for="f-make">Make</label><input id="f-make" name="make" maxlength="30" autocomplete="off" required placeholder="Toyota"></div>
+      <div class="o-field"><label for="f-model">Model</label><input id="f-model" name="model" maxlength="30" autocomplete="off" required placeholder="Yaris"></div>
+      <div class="o-field"><label for="f-reg">Registration</label><input id="f-reg" name="reg" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" required placeholder="AB12 CDE"></div>
+      <p class="note">When you're parked outside, tap "I'm here" on your order page and we'll bring your food out.</p></fieldset>
+     <fieldset><legend>Which night?</legend><div class="o-opts" id="o-nights"></div></fieldset>
+     <fieldset><legend>What time?</legend><div class="o-opts" id="o-slots"></div></fieldset>
+     <fieldset><legend>Your details</legend>
+      <div class="o-field"><label for="f-name">Name</label><input id="f-name" name="name" maxlength="60" autocomplete="name" required></div>
+      <div class="o-field"><label for="f-phone">Mobile number</label><input id="f-phone" name="phone" type="tel" maxlength="20" autocomplete="tel" required aria-describedby="h-phone"><small id="h-phone">Only used if there's a question about your order.</small></div>
+      <div class="o-field"><label for="f-allergy">Allergies (optional)</label><textarea id="f-allergy" name="allergy" rows="2" maxlength="300" aria-describedby="h-allergy"></textarea><small id="h-allergy">By filling this in, you agree that we can use it to prepare your order safely.</small></div></fieldset>
+     <label class="o-check"><input type="checkbox" name="allergensRead" required><span>I've read the <a href="allergens.html" target="_blank" rel="noopener">allergen guide (opens in a new tab)</a>.</span></label>
+     <p class="o-error" id="o-error" role="alert" tabindex="-1" hidden></p>
+     <button class="btn solid" id="o-pay" type="submit">Pay</button>
+     <p class="note">You'll pay by card on SumUp's secure page. By paying you agree to our <a href="terms.html">terms</a> and <a href="refunds.html">refund policy</a>. Our <a href="privacy.html">privacy page</a> explains how we use your details.</p>
+    </form>
+   </div>
+  </div>
  </div>
- <div><h2>Walk in</h2><div class="rule"></div>
-  <div class="prose"><p>You can also order at the counter when we're open. Card and contactless are accepted.</p><p>On busy nights, online orders with a time slot are cooked in slot order, so it helps to order ahead.</p><p>Got an allergy? Tell us before you order, and read our <a href="allergens.html">allergen guide</a>.</p></div>
- </div>
-</div></section>
+</section>
+<a class="o-bar" id="o-bar" href="#o-basket" hidden><span id="o-bar-text"></span><span>View order</span></a>
+<div class="o-live" id="o-live" aria-live="polite"></div>
+<dialog class="o-dialog" id="o-item" aria-labelledby="o-item-title"><form id="o-item-form"><div class="in" id="o-item-body"></div><div class="acts"><button type="button" class="btn" data-close>Back</button><button type="submit" class="btn solid" id="o-item-add">Add to order</button></div></form></dialog>
 
 </main>
 <footer><div class="wrap"><span class="mark">BENEATH THE BURN</span><span>Look closer. Taste deeper.</span><span>Roll With It Café, Pump Lane, Hayes UB3 3NB</span><span><a href="https://www.instagram.com/beneaththeburn/">@beneaththeburn on Instagram</a></span></div>
