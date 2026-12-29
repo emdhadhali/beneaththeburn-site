@@ -31,7 +31,7 @@ export const MENU = [
   { section: 'Sides', items: [
     { id: 'fries', name: 'Fries', price: 300 },
     { id: 'mac', name: 'Naga Mac Pie', price: 450, desc: 'Baked macaroni pie with three cheeses and gentle chilli.' },
-    { id: 'slaw', name: 'House Slaw', price: 300, desc: 'Raw mango, pomegranate, herbs and lime. No mayo.' },
+    { id: 'slaw', name: 'House Slaw', price: 300, desc: 'Creamy Texas-style slaw: cabbage, carrot, spring onion and radish in a cumin, cayenne and lime dressing.' },
   ] },
   { section: 'Extra sauces', items: [
     { id: 'xgold', name: 'Extra Golden Dip', price: 200 },
