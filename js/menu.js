@@ -19,6 +19,7 @@ export const MENU = [
   { section: 'Burgers', items: [
     { id: 'single', name: 'Single Smash', price: 750, desc: 'Beef patty, American cheese and pickled onions in a brioche bun.', groups: [SAUCE], ...BEEF },
     { id: 'double', name: 'Double Smash', price: 1000, desc: 'Two patties, double American cheese and pickled onions.', groups: [SAUCE], ...BEEF },
+    { id: 'sigchicken', name: 'Signature Chicken', price: 1050, desc: 'Crisp chicken fillet, hash brown, mozzarella, lettuce and mayonnaise, with a pot of Golden Dip.', extras: CHICKEN.extras, leave: ['No lettuce', 'No cheese', 'No hash brown', 'No mayonnaise', 'No Golden Dip', 'No bun'] },
     { id: 'chicken', name: 'Crispy Buttermilk Chicken', price: 850, desc: 'Crisp chicken fillet with lettuce and American cheese.', groups: [SAUCE], ...CHICKEN },
   ] },
   { section: 'Meal deal', items: [

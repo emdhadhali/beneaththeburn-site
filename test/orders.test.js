@@ -37,6 +37,7 @@ test('prices are worked out from the menu, and bad choices are refused', () => {
   assert.equal(priceLine({ id: 'meal', q: 2, picks: { fries: 2, drink: 0, sauce: 4 }, extras: [0], leave: [] }).p, 1400 + 700 + 200 + 250);
   assert.equal(priceLine({ id: 'single', q: 1, picks: { sauce: 0 }, extras: [5, 6], leave: [] }).p, 750 + 500 + 500);
   assert.equal(priceLine({ id: 'chicken', q: 1, picks: { sauce: 0 }, extras: [4], leave: [] }).o, 'House Sauce · Pulled beef (+£5.00)');
+  assert.deepEqual(priceLine({ id: 'sigchicken', q: 1, extras: [5], leave: [3] }), { id: 'sigchicken', n: 'Signature Chicken', o: 'Confit chicken (+£5.00) · No mayonnaise', p: 1050 + 500, q: 1 });
   for (const bad of [null, {}, { id: 'constructor', q: 1 }, { id: 'fries', q: 0 }, { id: 'fries', q: 1.5 }, { id: 'single', q: 1 }, { id: 'single', q: 1, picks: { sauce: 9 } },
     { id: 'single', q: 1, picks: { sauce: 0 }, extras: [0, 0] }, { id: 'fries', q: 1, extras: [0] }]) assert.equal(priceLine(bad), null);
 });
