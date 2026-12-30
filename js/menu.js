@@ -36,7 +36,7 @@ export const MENU = [
     { id: 'slaw', name: 'House Slaw', price: 300, desc: 'Creamy Texas-style slaw: cabbage, carrot, spring onion and radish in a cumin, cayenne and lime dressing.' },
   ] },
   { section: 'Extra sauces', items: [
-    { id: 'xgold', name: 'Extra Golden Dip', price: 200 },
+    { id: 'xgold', name: 'Extra Golden Dip', price: 200, desc: 'A rich, peppery southern-style gravy for dipping.' },
     { id: 'xhot', name: 'Extra Extra Hot Chilli', price: 100 },
     { id: 'xother', name: 'Any other extra sauce', price: 75, groups: [{ key: 'pot', label: 'Which sauce', choices: [['House Sauce', 0], ['Signature Chilli', 0], ['Spiced BBQ', 0]] }] },
   ] },
