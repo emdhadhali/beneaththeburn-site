@@ -1,0 +1,10 @@
+.*
+*.md
+build.py
+CNAME
+package.json
+package-lock.json
+wrangler.jsonc
+node_modules
+worker
+test

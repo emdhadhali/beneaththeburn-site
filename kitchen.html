@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitchen · Beneath the Burn</title>
+<meta name="description" content="Online orders for the kitchen.">
+<meta name="claude:search" content="Beneath the Burn website, Online orders for the kitchen. Multi-page site for a halal smash burger and smoked meats kitchen in Hayes: home, menu with prices, order and collect, about, allergens and contact pages. Dark charcoal pages with an ivory serif wordmark and copper accents.">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/order.css">
+<script type="module" src="js/kitchen.js"></script>
+<meta name="robots" content="noindex">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<nav aria-label="Main"><div class="wrap"><a class="mark" href="index.html">BENEATH THE BURN</a><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="allergens.html">Allergens</a></li><li><a href="contact.html">Contact</a></li><li><a class="cta" href="order.html">Order</a></li></ul></div></nav>
+<main id="main" tabindex="-1">
+
+<section style="border-top:0;padding-top:36px"><div class="wrap">
+ <form id="k-login" class="k-login" hidden><h1>Kitchen</h1><div class="rule"></div><div class="o-field"><label for="k-code">Passcode</label><input id="k-code" type="password" autocomplete="current-password" required></div><p class="o-err" id="k-msg" role="alert"></p><button class="btn solid">Open</button></form>
+ <div id="k-app" hidden>
+  <div class="k-top"><h1>Online orders</h1><label>Night <select id="k-night"></select></label><button class="btn" type="button" id="k-sound">Turn on sound</button></div>
+  <p><b id="k-counts"></b><br><span class="note" id="k-net" role="status"></span></p>
+  <p class="o-error" id="k-alert" role="alert" hidden></p>
+  <h2 class="label">To cook</h2><div class="k-cards" id="k-new"></div>
+  <h2 class="label">Ready</h2><div class="k-cards" id="k-ready"></div>
+  <div class="k-top"><b id="k-state"></b><button class="btn" type="button" id="k-toggle"></button></div>
+  <details class="k-set" id="k-settings"><summary>Times, nights and sold out items</summary><form id="k-set">
+   <div class="k-row"><div class="o-field"><label for="k-cap">Orders per time</label><input id="k-cap" name="cap" type="number" min="1" max="50" required></div>
+   <div class="o-field"><label for="k-gap">Minutes between times</label><select id="k-gap" name="gap"><option>15</option><option>30</option><option>60</option></select></div>
+   <div class="o-field"><label for="k-notice">Shortest notice, in minutes</label><input id="k-notice" name="notice" type="number" min="0" max="180" required></div></div>
+   <fieldset><legend>Nights open for online orders</legend><div id="k-nights"></div></fieldset>
+   <fieldset><legend>Sold out</legend><div id="k-sold"></div></fieldset>
+   <p><button class="btn solid">Save</button></p></form></details>
+  <h2 class="label">Handed over or cancelled</h2><div class="k-cards" id="k-done"></div>
+  <p><button class="btn" type="button" id="k-out">Sign out</button></p>
+ </div>
+</div></section>
+
+</main>
+<footer><div class="wrap"><span class="mark">BENEATH THE BURN</span><span>Look closer. Taste deeper.</span><span>Roll With It Café, Pump Lane, Hayes UB3 3NB</span><span><a href="https://www.instagram.com/beneaththeburn/">@beneaththeburn on Instagram</a></span></div>
+<div class="wrap legal"><ul><li><a href="terms.html">Terms</a></li><li><a href="refunds.html">Refunds</a></li><li><a href="privacy.html">Privacy and cookies</a></li><li><a href="accessibility.html">Accessibility</a></li></ul>
+<p>Beneath the Burn is a trading name of Ali Management Limited, registered in England and Wales, company number 12861820. Trading address: Roll With It Café, Pump Lane, Hayes UB3 3NB. Email: <a href="mailto:beneaththeburn00@gmail.com">beneaththeburn00@gmail.com</a>.</p></div></footer>
+</body>
+</html>
