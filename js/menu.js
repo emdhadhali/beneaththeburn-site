@@ -26,15 +26,15 @@ export const MENU = [
     { id: 'meal', name: 'Double Smash Meal', price: 1400, desc: 'A Double Smash, fries and an ICE soft drink.', groups: [FRIES, DRINK, SAUCE], ...BEEF },
   ] },
   { section: 'Loaded fries', items: [
-    { id: 'chickenlf', name: 'Crispy Chicken Loaded Fries', price: 800, desc: 'Crispy buttermilk chicken over fries.', groups: [SAUCE] },
-    { id: 'pulled', name: 'Pulled Beef Loaded Fries', price: 1000, desc: 'Slow-smoked pulled beef, finished with Spiced BBQ.', groups: [SAUCE] },
-    { id: 'burnt', name: 'Burnt Ends Loaded Fries', price: 1000, desc: 'Smoked, caramelised beef burnt ends.', groups: [SAUCE] },
-    { id: 'confit', name: 'Chicken Confit Loaded Fries', price: 1000, desc: 'Smoked chicken thigh slow-cooked in ghee.', groups: [SAUCE] },
+    { id: 'chickenlf', name: 'Crispy Chicken Loaded Fries', price: 800, desc: 'Crispy buttermilk chicken over fries, with mozzarella, crispy onions and parsley.', groups: [SAUCE] },
+    { id: 'pulled', name: 'Pulled Beef Loaded Fries', price: 1000, desc: 'Slow-smoked pulled beef over fries, with mozzarella, crispy onions and parsley.', groups: [SAUCE] },
+    { id: 'burnt', name: 'Burnt Ends Loaded Fries', price: 1000, desc: 'Smoked, caramelised beef burnt ends over fries, with mozzarella, crispy onions and parsley.', groups: [SAUCE] },
+    { id: 'confit', name: 'Chicken Confit Loaded Fries', price: 1000, desc: 'Smoked chicken thigh slow-cooked in ghee, over fries, with mozzarella, crispy onions and parsley.', groups: [SAUCE] },
   ] },
   { section: 'Sides', items: [
     { id: 'fries', name: 'Fries', price: 300 },
     { id: 'mac', name: 'Naga Mac Pie', price: 450, desc: 'Baked macaroni pie with three cheeses and gentle chilli.' },
-    { id: 'slaw', name: 'House Slaw', price: 300, desc: 'Creamy Texas-style slaw: cabbage, carrot, spring onion and radish in a cumin, cayenne and lime dressing.' },
+    { id: 'slaw', name: 'House Slaw', price: 300, desc: 'Creamy Texas-style slaw: cabbage, carrot, spring onion and radish in a cumin, cayenne and lime dressing, topped with crispy onions.' },
   ] },
   { section: 'Extra sauces', items: [
     { id: 'xgold', name: 'Extra Golden Dip', price: 200, desc: 'A rich, peppery southern-style gravy for dipping.' },
