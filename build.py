@@ -65,7 +65,7 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken
  <div><h2 class="label">Burgers</h2>
   {item("Single Smash","£7.50","A smashed British beef patty with American cheese and pickled onions in a soft brioche bun, with your choice of sauce.")}
   {item("Double Smash","£10","Two smashed patties, double American cheese and pickled onions, with your choice of sauce.")}
-  {item("Crispy Buttermilk Chicken","£8.50","A crisp buttermilk chicken fillet with lettuce, cheese and your choice of sauce.")}
+  {item("Crispy Buttermilk Chicken","£8.50","A crisp buttermilk chicken fillet with lettuce, American cheese and your choice of sauce.")}
  </div>
  <div><h2 class="label">Meal deal</h2>
   {item("Double Smash Meal","£14","A Double Smash, fries and an ICE soft drink. Swap the fries for Crispy Chicken Loaded Fries for £5 more, or any smoked loaded fries for £7 more.")}
@@ -76,6 +76,8 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken
   {item("Turkey bacon","£1.50")}
   {item("Jalapeños","£0.75")}
   {item("Caramelised onions","£1","Swap the pickled onions for caramelised onions.")}
+  {item("Pulled beef","£5","Slow-smoked pulled beef chuck, added to any burger.")}
+  {item("Confit chicken","£5","A piece of smoked chicken thigh slow-cooked in ghee, added to any burger.")}
   <p class="note">Want something left off? Ask for no pickled onions, no cheese or no bun.</p>
  </div>
  <div><h2 class="label">Loaded fries</h2>
@@ -229,7 +231,7 @@ page('allergens.html','Allergens · Beneath the Burn','Allergen information for 
 <tr role="row"><th role="rowheader" scope="row">Sulphites</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None confirmed yet</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: pickled onions (Single and Double Smash), jalapeños, turkey bacon, Naga Mac Pie, House Slaw, House Sauce, Signature Chilli, Extra Hot Chilli, soft drinks</td></tr>
 <tr role="row"><th role="rowheader" scope="row">Fish, crustaceans, molluscs, lupin</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None in our current recipes</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Not used in our recipes, but we cook in a shared kitchen</td></tr>
 </tbody></table></div>
-<p class="note" style="margin-top:24px">Burgers and loaded fries come with a sauce, so check the sauce as well as the dish. The Kids Meal is either nuggets or a single patty burger, so check those lines. Recipes and suppliers can change, so always ask us when you order. We'll also give you allergen information when you collect.</p>
+<p class="note" style="margin-top:24px">Burgers and loaded fries come with a sauce, so check the sauce as well as the dish. If you add an extra, such as pulled beef or confit chicken, check its line too. The Kids Meal is either nuggets or a single patty burger, so check those lines. Recipes and suppliers can change, so always ask us when you order. We'll also give you allergen information when you collect.</p>
 </div></section>
 ''')
 
