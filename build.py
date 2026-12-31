@@ -65,7 +65,8 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken
  <div><h2 class="label">Burgers</h2>
   {item("Single Smash","£7.50","A smashed British beef patty with American cheese and pickled onions in a soft brioche bun, with your choice of sauce.")}
   {item("Double Smash","£10","Two smashed patties, double American cheese and pickled onions, with your choice of sauce.")}
-  {item("Crispy Buttermilk Chicken","£8.50","A crisp buttermilk chicken fillet with lettuce, cheese and your choice of sauce.")}
+  {item("Signature Chicken","£10.50","A crisp buttermilk chicken fillet with a hash brown, mozzarella, lettuce and mayonnaise. Comes with a pot of Golden Dip, our peppery gravy.")}
+  {item("Crispy Buttermilk Chicken","£8.50","A crisp buttermilk chicken fillet with lettuce, American cheese and your choice of sauce.")}
  </div>
  <div><h2 class="label">Meal deal</h2>
   {item("Double Smash Meal","£14","A Double Smash, fries and an ICE soft drink. Swap the fries for Crispy Chicken Loaded Fries for £5 more, or any smoked loaded fries for £7 more.")}
@@ -76,11 +77,14 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken
   {item("Turkey bacon","£1.50")}
   {item("Jalapeños","£0.75")}
   {item("Caramelised onions","£1","Swap the pickled onions for caramelised onions.")}
+  {item("Pulled beef","£5","Slow-smoked pulled beef chuck, added to any burger.")}
+  {item("Confit chicken","£5","A piece of smoked chicken thigh slow-cooked in ghee, added to any burger.")}
   <p class="note">Want something left off? Ask for no pickled onions, no cheese or no bun.</p>
  </div>
  <div><h2 class="label">Loaded fries</h2>
-  {item("Crispy Chicken Loaded Fries","£8","Crispy buttermilk chicken over fries, with your choice of sauce.")}
-  {item("Pulled Beef Loaded Fries","£10","Slow-smoked pulled beef chuck over fries, finished with Spiced BBQ.")}
+  <p class="note" style="margin:0 0 20px">Every loaded fries comes with mozzarella, crispy onions and parsley, plus your choice of sauce.</p>
+  {item("Crispy Chicken Loaded Fries","£8","Crispy buttermilk chicken over fries.")}
+  {item("Pulled Beef Loaded Fries","£10","Slow-smoked pulled beef chuck over fries.")}
   {item("Burnt Ends Loaded Fries","£10","Smoked, caramelised beef burnt ends over fries.")}
   {item("Chicken Confit Loaded Fries","£10","Smoked chicken thigh slow-cooked in ghee, over fries.")}
   <p class="note">Ask about this weekend's smoked specials.</p>
@@ -88,12 +92,12 @@ page('menu.html','Menu · Beneath the Burn','Smash burgers, a meal deal, chicken
  <div><h2 class="label">Sides</h2>
   {item("Fries","£3")}
   {item("Naga Mac Pie","£4.50","Baked macaroni pie with three cheeses and a gentle chilli warmth.")}
-  {item("House Slaw","£3","Creamy Texas-style slaw: cabbage, carrot, spring onion and radish in a cumin, cayenne and lime dressing.")}
+  {item("House Slaw","£3","Creamy Texas-style slaw: cabbage, carrot, spring onion and radish in a cumin, cayenne and lime dressing, topped with crispy onions.")}
  </div>
  <div><h2 class="label">Sauces</h2>
   <ul class="chips"><li>House Sauce</li><li>Signature Chilli</li><li>Extra Hot Chilli</li><li>Golden Dip</li><li>Spiced BBQ</li></ul>
-  <p class="note" style="margin:0 0 20px">One sauce comes with every burger and loaded fries: House Sauce, Signature Chilli, Extra Hot Chilli or Spiced BBQ. Golden Dip is always £2 extra.</p>
-  {item("Extra Golden Dip","£2")}
+  <p class="note" style="margin:0 0 20px">One sauce comes with every burger and loaded fries: House Sauce, Signature Chilli, Extra Hot Chilli or Spiced BBQ. Golden Dip is £2 extra. The Signature Chicken comes with Golden Dip instead of a choice of sauce.</p>
+  {item("Extra Golden Dip","£2","A rich, peppery southern-style gravy for dipping.")}
   {item("Extra Extra Hot Chilli","£1")}
   {item("Any other extra sauce","£0.75")}
  </div>
@@ -219,17 +223,17 @@ page('allergens.html','Allergens · Beneath the Burn','Allergen information for 
 <tbody role="rowgroup">
 <tr role="row"><th role="rowheader" scope="row">Peanuts</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>Peanut Butter milkshake</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>May contain, from the naga pickle we use: Signature Chilli, Naga Mac Pie</td></tr>
 <tr role="row"><th role="rowheader" scope="row">Nuts</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None in our recipes</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>May contain, from the naga pickle we use: Signature Chilli, Naga Mac Pie</td></tr>
-<tr role="row"><th role="rowheader" scope="row">Milk</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>All burgers with cheese, extra cheese, Crispy Buttermilk Chicken, Crispy Chicken Loaded Fries, Chicken Confit (ghee), Naga Mac Pie, both milkshakes, Smoked Chai</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: chicken nuggets, Pulled Beef</td></tr>
-<tr role="row"><th role="rowheader" scope="row">Cereals containing gluten</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>Burger buns (all burgers), Crispy Buttermilk Chicken, Crispy Chicken Loaded Fries, chicken nuggets, Naga Mac Pie, Peanut Butter milkshake, Signature Chilli</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: Spiced BBQ, Pulled Beef, Burnt Ends, fries, turkey bacon, soft drinks</td></tr>
-<tr role="row"><th role="rowheader" scope="row">Egg</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>House Sauce, Golden Dip, Naga Mac Pie, House Slaw</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: burger buns, crispy chicken, chicken nuggets, Pulled Beef</td></tr>
-<tr role="row"><th role="rowheader" scope="row">Mustard</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>House Sauce, Signature Chilli, Naga Mac Pie, Spiced BBQ, Pulled Beef, Burnt Ends</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: Golden Dip, House Slaw (mayo label)</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Milk</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>All burgers with cheese, extra cheese, Signature Chicken, Crispy Buttermilk Chicken, all loaded fries (mozzarella), Chicken Confit (ghee), Naga Mac Pie, both milkshakes, Smoked Chai</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: chicken nuggets, Pulled Beef</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Cereals containing gluten</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>Burger buns (all burgers), Signature Chicken, Crispy Buttermilk Chicken, all loaded fries and House Slaw (crispy onions), chicken nuggets, Naga Mac Pie, Peanut Butter milkshake, Signature Chilli</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: Spiced BBQ, Pulled Beef, Burnt Ends, fries, turkey bacon, soft drinks</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Egg</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>House Sauce, Signature Chicken (mayonnaise), Naga Mac Pie, House Slaw</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: burger buns, crispy chicken, chicken nuggets, Pulled Beef</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Mustard</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>House Sauce, Signature Chilli, Naga Mac Pie, Spiced BBQ, Pulled Beef, Burnt Ends</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: House Slaw and Signature Chicken (mayo label)</td></tr>
 <tr role="row"><th role="rowheader" scope="row">Sesame</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None confirmed yet</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: burger buns</td></tr>
-<tr role="row"><th role="rowheader" scope="row">Soya</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None confirmed yet</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>May contain: chicken nuggets. Checking: burger buns, cheese slices, crispy chicken, Pulled Beef, turkey bacon, both milkshakes</td></tr>
-<tr role="row"><th role="rowheader" scope="row">Celery</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None confirmed yet</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: House Sauce, Extra Hot Chilli, Pulled Beef, turkey bacon</td></tr>
-<tr role="row"><th role="rowheader" scope="row">Sulphites</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None confirmed yet</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: pickled onions (Single and Double Smash), jalapeños, turkey bacon, Naga Mac Pie, House Slaw, House Sauce, Signature Chilli, Extra Hot Chilli, soft drinks</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Soya</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None confirmed yet</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>May contain: chicken nuggets. Checking: burger buns, cheese slices, crispy chicken, hash brown (Signature Chicken), Pulled Beef, turkey bacon, both milkshakes</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Celery</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None confirmed yet</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: House Sauce, Extra Hot Chilli, Golden Dip (also served with the Signature Chicken), Pulled Beef, turkey bacon</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Sulphites</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None confirmed yet</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Checking: pickled onions (Single and Double Smash), jalapeños, turkey bacon, Naga Mac Pie, House Slaw, House Sauce, Signature Chilli, Extra Hot Chilli, Golden Dip (also served with the Signature Chicken), hash brown (Signature Chicken), crispy onions (all loaded fries and House Slaw), soft drinks</td></tr>
 <tr role="row"><th role="rowheader" scope="row">Fish, crustaceans, molluscs, lupin</th><td role="cell"><span class="cell-label" aria-hidden="true">Contains</span>None in our current recipes</td><td role="cell"><span class="cell-label" aria-hidden="true">May contain, or still checking</span>Not used in our recipes, but we cook in a shared kitchen</td></tr>
 </tbody></table></div>
-<p class="note" style="margin-top:24px">Burgers and loaded fries come with a sauce, so check the sauce as well as the dish. The Kids Meal is either nuggets or a single patty burger, so check those lines. Recipes and suppliers can change, so always ask us when you order. We'll also give you allergen information when you collect.</p>
+<p class="note" style="margin-top:24px">Burgers and loaded fries come with a sauce, so check the sauce as well as the dish. If you add an extra, such as pulled beef or confit chicken, check its line too. The Kids Meal is either nuggets or a single patty burger, so check those lines. Recipes and suppliers can change, so always ask us when you order. We'll also give you allergen information when you collect.</p>
 </div></section>
 ''')
 

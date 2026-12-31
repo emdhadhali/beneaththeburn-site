@@ -7,5 +7,8 @@
   // Cloudflare makes this database on the first deploy.
   "d1_databases": [{ "binding": "DB", "database_name": "beneaththeburn-orders" }],
   "triggers": { "crons": ["7 * * * *"] },
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // Test builds of pull requests. Left empty on purpose: they get no orders database and no SumUp key,
+  // so they show the pages with ordering closed and can never touch real orders.
+  "previews": {}
 }
